@@ -3,7 +3,7 @@
 
 package:
   name: r-genie
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: dc1038fc69c961adc28c5c2174e561908ac1f884f2370b480395517ba736c3d9
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
